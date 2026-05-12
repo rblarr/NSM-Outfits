@@ -311,6 +311,42 @@ a:hover { text-decoration: underline; }
   padding-top: .6rem;
 }
 
+.pin-btn {
+  margin-top: .75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  align-self: flex-start;
+  background: #e60023;
+  color: #fff;
+  padding: .5rem .85rem;
+  border-radius: 999px;
+  font-size: .82rem;
+  font-weight: 600;
+  letter-spacing: .01em;
+  box-shadow: 0 2px 6px rgba(230,0,35,.18);
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.pin-btn:hover {
+  background: #c00120;
+  color: #fff;
+  text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(230,0,35,.28);
+}
+.pin-ico {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  color: #e60023;
+  font-size: .9rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
 .callout-small {
   margin-top: 1.5rem;
   padding: 1rem 1.25rem;
